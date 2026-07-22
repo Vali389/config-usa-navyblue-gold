@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <!-- Premium radial background gradient -->
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%" fx="30%" fy="30%">
+      <stop offset="0%" stop-color="#1a316c" />
+      <stop offset="100%" stop-color="#0a1a3d" />
+    </radialGradient>
+    <!-- Luxury metallic gold linear gradient -->
+    <linearGradient id="goldGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a07d30" />
+      <stop offset="35%" stop-color="#c9a24c" />
+      <stop offset="70%" stop-color="#e8d9a8" />
+      <stop offset="100%" stop-color="#c9a24c" />
+    </linearGradient>
+    <!-- Soft shadow for the monogram -->
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+  <!-- Background circle with gold outline -->
+  <circle cx="50" cy="50" r="46" fill="url(#bgGradient)" stroke="url(#goldGradient)" stroke-width="3" />
+  <!-- Elegant Stylized Monogram "C" -->
+  <path d="M62 34 C56 26 43 26 36 34 C29 42 29 58 36 66 C43 74 56 74 62 66 C65 62 66 59 66 55" 
+        fill="none" 
+        stroke="url(#goldGradient)" 
+        stroke-width="8" 
+        stroke-linecap="round"
+        filter="url(#shadow)" />
+  <!-- Small gold star/sparkle inside -->
+  <path d="M52 46 L53.5 49.5 L57 50 L54 52.5 L55 56 L52 54 L49 56 L50 52.5 L47 50 L50.5 49.5 Z" 
+        fill="url(#goldGradient)" />
+</svg>
